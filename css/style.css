@@ -1,0 +1,12 @@
+.btn-custom {
+        background: linear-gradient(45deg, #6a11cb, #2585fc);
+      }
+
+      footer {
+        background: #1c242d;
+        color: white;
+        height: 50px;
+      }
+      .navbar {
+        background: #1c242d;
+      }
